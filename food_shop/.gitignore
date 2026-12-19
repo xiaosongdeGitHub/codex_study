@@ -1,0 +1,19 @@
+# Dependencies and build output
+node_modules/
+dist/
+.vite/
+.npm-cache/
+
+# Logs and local environment
+*.log
+npm-debug.log*
+.env
+.env.*
+!.env.example
+*.local
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
